@@ -1,0 +1,11 @@
+student_id,name,past_attendance_pct,study_hours,assignment_pct,commute_km,internal_score
+STU101,Aarav Sharma,88,4,92,5,82
+STU102,Diya Patel,72,2,65,18,60
+STU103,Rohan Verma,94,5,98,3,89
+STU104,Meera Nair,64,1,50,25,52
+STU105,Kabir Singh,81,3,80,12,74
+STU106,Ananya Roy,76,2,70,15,68
+STU107,Vivaan Gupta,58,1,40,30,45
+STU108,Isha Kapoor,96,6,95,2,94
+STU109,Arjun Reddy,69,2,60,22,58
+STU110,Tara Sen,84,4,85,8,79
